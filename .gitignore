@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Modeller ve veri
+*.h5
+*.keras
+*.pt
+*.pth
+speech_crnn.pt
+data/
+data_test/
+*.wav
+sample.wav
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
