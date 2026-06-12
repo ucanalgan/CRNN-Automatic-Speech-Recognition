@@ -1,5 +1,8 @@
-torch
-torchaudio
+torch>=2.0.0
+torchaudio>=2.0.0
 numpy
-soundfile
+jiwer
 sounddevice
+soundfile  # torchaudio audio backend on Windows (FLAC decoding)
+flashlight-text  # CTC beam search decoder backend for torchaudio
+kenlm  # n-gram LM support for the beam search decoder (builds from source; needs MSVC on Windows)

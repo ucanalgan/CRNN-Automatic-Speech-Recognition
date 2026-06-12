@@ -1,24 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
+# Environment
 .venv/
-venv/
-env/
+__pycache__/
+*.pyc
 
-# Modeller ve veri
-*.h5
-*.keras
-*.pt
-*.pth
-speech_crnn.pt
+# Data (downloaded by data.py, ~7 GB extracted)
 data/
-data_test/
-*.wav
-sample.wav
 
-# IDE / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# Model checkpoints (~271 MB each)
+checkpoints/
+*.pt
